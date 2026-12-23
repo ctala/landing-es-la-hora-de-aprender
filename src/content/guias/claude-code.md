@@ -1,7 +1,7 @@
 ---
 title: 'Claude Code: qué es, cómo empezar y cuánto cuesta'
 date: '2026-05-28'
-updatedAt: '2026-11-17'
+updatedAt: '2026-12-23'
 description: Claude Code es la CLI de Anthropic para programar con IA desde la terminal. Qué hace, cuánto cuesta, cómo instalarlo y cuándo conviene — desde la cancha del podcast.
 seoTitle: 'Claude Code: qué es, cómo empezar y cuánto cuesta (2026)'
 seoDescription: Claude Code es la CLI de Anthropic para programar con IA desde tu terminal. Qué hace, precio, cómo instalarlo y cuándo conviene usarlo. Guía práctica 2026.
@@ -21,6 +21,7 @@ keywords:
 - claude code para emprendedores
 - claude code alucinaciones
 relatedEpisodes:
+- 30
 - 29
 - 19
 - 18
@@ -171,6 +172,10 @@ Resumen de opciones:
 Depende de tu volumen. Si usas Claude Code para tareas puntuales (un par de horas a la semana), el plan Pro o la capa gratuita bastan. Si lo tienes corriendo en modos agénticos durante varias horas al día, el Max se paga solo.
 
 Lo que sí no conviene es no tener ningún plan de contingencia. En el podcast aprendimos en carne propia: un SLA de 93.7% — que es el uptime real que midieron en GitHub durante un mes — equivale a 45 horas de downtime mensual. Si tu productividad depende de una sola herramienta sin plan B, eres rehén (EP07). La recomendación operativa: consume Claude vía AWS Bedrock o Azure, no directo, para que una caída de la infraestructura de Anthropic no te deje sin servicio.
+
+### ¿Ahorras cambiando de modelo en cada tarea?
+
+Menos de lo que parece. Cristian pasó muchos días creando un optimizador que mandaba cada pedido a Haiku, Sonnet u Opus según su dificultad. El ahorro fue mínimo, porque al cambiar de modelo se pierde el caché y eso sale más caro ([EP30](/episodios/30-premios-ia-2026-mejores-herramientas/)). Para el día a día, Rodrigo recomienda dejar un modelo puesto y trabajar con ese.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: 'n8n: qué es, para qué sirve y cómo automatizar sin código'
 date: '2026-05-28'
-updatedAt: '2026-05-28'
+updatedAt: '2026-12-23'
 description: n8n es la herramienta de automatización open source con editor visual. Qué es, cómo funciona, cuánto cuesta, casos de uso reales y cuándo conviene frente a un agente de IA.
 seoTitle: 'n8n: qué es, para qué sirve y cómo automatizar sin código (2026)'
 seoDescription: n8n es la herramienta de automatización open source que conecta apps y servicios con flujos visuales. Qué es, cómo funciona, cuánto cuesta y casos de uso reales en 2026.
@@ -18,6 +18,7 @@ keywords:
 - n8n para empresas
 - n8n self hosted
 relatedEpisodes:
+- 30
 - 29
 - 2
 - 12
@@ -225,6 +226,12 @@ La regla: un workflow por responsabilidad. Separa la captura de la notificación
 Este es el error conceptual más costoso: automatizar con n8n algo que en realidad necesita criterio — leer el contexto, manejar la ambigüedad, decidir entre opciones sin patrón fijo.
 
 Un ejemplo real del podcast (EP12): si el proceso implica "revisar si este lead es calificado según criterios que cambian según el contexto", n8n puede hacer los pasos fijos pero la decisión de calificación necesita un LLM — o un humano. El nodo de IA en n8n resuelve eso: puedes meter la decisión dentro del flujo sin que el flujo completo se vuelva un agente.
+
+### El error inverso: llenar de reglas a un agente para que sea predecible
+
+También pasa al revés. En el [episodio 30](/episodios/30-premios-ia-2026-mejores-herramientas/) Cristian contó que había sobrecargado de reglas a sus agentes para que siempre respondieran igual, y terminó devolviendo esos procesos a n8n. Su conclusión: si algo tiene que ser determinista, tiene que ser una automatización. Los agentes los dejó para lo que pide más criterio, como revisar el correo y preparar propuestas comerciales.
+
+El ejemplo de Rodrigo sirve como prueba rápida: si llega un correo con cierta información y hay que extraer unos campos y registrarlos en una planilla, la IA puede clasificar dentro de un nodo, pero no necesita decidir cada vez cómo se hace el resto.
 
 ---
 

@@ -34,6 +34,10 @@
       "hash": "01861de1dfffb5bf",
       "updatedAt": "2026-07-28"
     },
+    "src/content/glosario/spec-driven-development.md": {
+      "hash": "25c1265fc09a708b",
+      "updatedAt": "2026-12-23"
+    },
     "src/content/glosario/temperatura.md": {
       "hash": "340aa4f2392957a8",
       "updatedAt": "2026-06-12"
@@ -47,28 +51,28 @@
       "updatedAt": "2026-11-17"
     },
     "src/content/guias/claude-code.md": {
-      "hash": "fe7cc62494de0627",
-      "updatedAt": "2026-11-17"
+      "hash": "7636a490c2c06239",
+      "updatedAt": "2026-12-23"
     },
     "src/content/guias/emprender-con-ia.md": {
       "hash": "a0b29758ff20715b",
       "updatedAt": "2026-05-28"
     },
     "src/content/guias/gemini-vs-chatgpt.md": {
-      "hash": "a227a3a934e2b309",
-      "updatedAt": "2026-11-17"
+      "hash": "1f14b895f190c99e",
+      "updatedAt": "2026-12-23"
     },
     "src/content/guias/hermes-agent.md": {
-      "hash": "f0304e89928293fe",
-      "updatedAt": "2026-05-28"
+      "hash": "0936b8d44508e5e4",
+      "updatedAt": "2026-12-23"
     },
     "src/content/guias/ia-local.md": {
       "hash": "5cc354c467f8098a",
       "updatedAt": "2026-07-28"
     },
     "src/content/guias/n8n.md": {
-      "hash": "9e3304911af3b560",
-      "updatedAt": "2026-05-28"
+      "hash": "55d157d5dc65421e",
+      "updatedAt": "2026-12-23"
     },
     "src/content/guias/openclaw.md": {
       "hash": "63679efe46a89a65",

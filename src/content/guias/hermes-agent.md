@@ -1,7 +1,7 @@
 ---
 title: 'Hermes Agent: qué es, cómo funciona y por qué la gente está migrando'
 date: '2026-05-28'
-updatedAt: '2026-05-28'
+updatedAt: '2026-12-23'
 description: Hermes es el agente IA open source de Nous Research que superó a OpenClaw en instalaciones tras los cambios de Anthropic. Qué es, por qué la gente migra, cómo empezar y cuándo OpenClaw aún tiene sentido.
 seoTitle: 'Hermes Agent: qué es y por qué supera a OpenClaw (2026)'
 seoDescription: Hermes Agent es el framework open source de Nous Research que superó a OpenClaw en instalaciones. Dreaming, skill bundles, qué cerebro usar y cómo empezar. Guía 2026.
@@ -15,6 +15,7 @@ keywords:
 - dreaming hermes
 - skill bundles hermes
 relatedEpisodes:
+- 30
 - 29
 - 28
 - 27
@@ -116,6 +117,18 @@ Hermes no tiene un LLM propio integrado por defecto — elige el que quieras. Lo
 - **Grok (xAI):** en EP14 salió la conexión nativa de Grok para Hermes y OpenClaw — "ya no hace falta entrar por API, es un cerebro más entre los que puedes elegir" (EP14).
 
 Lo que ya no funciona bien: Claude Opus vía Anthropic cuesta ~15x más al mes en uso agéntico intensivo desde la API directa (EP08). El costo lo hace impráctica para la mayoría de los usos en LATAM.
+
+---
+
+## Hermes a fines de 2026: qué dicen los tres después de meses de uso
+
+En el [episodio 30](/episodios/30-premios-ia-2026-mejores-herramientas/) Hermes ganó el premio a la IA que llegó para quedarse, con los votos de Diego y Rodrigo. Lo que cambió desde que se escribió el resto de esta guía:
+
+- **Se puede usar con suscripciones que ya pagas.** Diego pagaba OpenRouter aparte hasta que lo conectó a su plan de ChatGPT. Cristian lo tiene con su suscripción de OpenAI y los créditos de Anthropic. Rodrigo gasta primero sus 200 dólares de créditos de Claude, que le duraron cerca de semana y media, y después baja a Astra.
+- **Tiene aplicación oficial para el celular.** Rodrigo recomienda poner el widget, que abre un chat nuevo de inmediato. A Cristian la aplicación no lo convence y sigue usándolo por Telegram.
+- **Le salió competencia en casa.** Claude Duet es más proactivo, pero Hermes trabaja de forma más nativa con carpetas y herramientas locales. Para Rodrigo y Cristian sigue siendo el agente principal.
+
+Una advertencia que sale de lo que les pasó a Diego y Rodrigo: si usas dos agentes para lo mismo, puedes dejar cosas sin ver o duplicar tareas. Define qué hace cada uno.
 
 ---
 

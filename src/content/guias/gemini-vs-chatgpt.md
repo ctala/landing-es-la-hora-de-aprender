@@ -1,7 +1,7 @@
 ---
 title: 'Gemini vs ChatGPT vs Claude: la comparativa real de 2026'
 date: '2026-05-28'
-updatedAt: '2026-11-17'
+updatedAt: '2026-12-23'
 description: Gemini, ChatGPT y Claude no hacen lo mismo. Cuándo elegir cada uno según tu caso real, qué pasó con KPMG y Google, y qué dice el benchmark de 53 modelos del podcast.
 seoTitle: 'Gemini vs ChatGPT vs Claude: comparativa real (2026)'
 seoDescription: Gemini, ChatGPT y Claude no hacen lo mismo. Cuándo elegir cada uno según tu caso real, qué pasó con KPMG y Google, y qué dice el benchmark de 53 modelos.
@@ -20,6 +20,7 @@ keywords:
 - chatgpt claude o gemini
 - chatgpt vs claude vs gemini
 relatedEpisodes:
+- 30
 - 28
 - 24
 - 23
@@ -138,6 +139,18 @@ Dos ideas se repiten:
 
 - **El más barato puede ser el que mejor te funciona.** En agosto, el modelo que mejor le funcionaba a Cristian en su agente principal era el más barato de todos los que probó: Qwen 3.7 Flash. Con los datos de su benchmark cambió el modelo de las noticias de Ecosistema Startup y pasó de unos US$400 semanales a unos US$50, sin bajar la calidad ([episodio 20](/episodios/20-stripe-openrouter-modelo-mas-barato-gana/)).
 - **La velocidad cuenta.** En las pruebas de Cristian, Claude Opus 5.5 entrega unos 80 tokens por segundo en un proyecto de código y Qwen 3.8 en Cerebras llega a 1.200. Rodrigo matiza: llega primero quien sabe aprovechar esa velocidad ([episodio 28](/episodios/28-escandalo-jensen-huang-ia-politica/)).
+
+---
+
+## Diciembre de 2026: Astra 6.3, Opus 5.6 y Gemini Neon
+
+Lo que los tres contaron en el [episodio 30](/episodios/30-premios-ia-2026-mejores-herramientas/), después de un mes de lanzamientos:
+
+- **Claude Opus 5.6** estaba primero en el índice de Artificial Analysis al grabar, con 65 puntos. Lo seguían Claude Fable 5.2 con 62 y GPT-6.3 Astra con 61.
+- **GPT-6.3 Astra** entiende video y música de forma nativa, algo que hasta entonces solo tenía Gemini. A Cristian le resolvió cosas que Opus 5.5 no había podido. Rodrigo lo encuentra demasiado extenso en sus respuestas.
+- **Gemini** pasó a nombres de elementos químicos: Helium es el liviano, Neon el intermedio y Carbon el más pesado. Rodrigo destaca a Neon para optimizar procesos, y que Gemini puede ver videos de YouTube.
+
+Rodrigo partió el año sin creer en Gemini y hoy lo usa más que ChatGPT para ofimática, para buscar en YouTube y para analizar video y audio. Aun así, cuando tuvieron que salvar una sola IA, la elegida fue Claude.
 
 ---
 
